@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8a1538">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://album.approvedbytheoffice.com; img-src https://album.approvedbytheoffice.com; media-src https://album.approvedbytheoffice.com; base-uri 'none'; form-action 'none'">
+  <title>Visitor Information</title>
+  <link rel="stylesheet" href="./visitor.css">
+  <script defer src="./visitor.js"></script>
+</head>
+<body>
+  <header class="toolbar">
+    <button id="language" type="button" lang="ar">العربية</button>
+  </header>
+  <main>
+    <h1 id="title">Visitor Information</h1>
+    <p id="status" role="status">Loading visitor information…</p>
+    <a id="location" class="location" target="_blank" rel="noopener noreferrer" hidden>Open location</a>
+    <div class="media">
+      <img id="photo" alt="Visitor photo" hidden>
+      <video id="video" controls playsinline preload="metadata" aria-label="Visitor video" hidden></video>
+    </div>
+  </main>
+  <noscript>Enable JavaScript to view visitor information.</noscript>
+</body>
+</html>
